@@ -1,0 +1,21 @@
+﻿Post_ID,generated_post_body,Ground_Truth_Score
+1,"I can never find my keys, I just leave them wherever. I always end up running late.",1
+2,"I totally forgot about that meeting. Oh well, guess it wasn’t that important.",1
+3,"I’ve been meaning to clean my room for weeks now, but I just can’t be bothered. I’ll deal with it later.",1
+4,I always leave things until the last minute. Planning is overrated anyway.,1
+5,"I’m kind of disorganized. My desk is a mess, but I work better that way… maybe.",2
+6,"I try to stick to a schedule, but I’m always so distracted. I’ll try again tomorrow.",2
+7,"I’ll get around to doing that task, just not today. Maybe next week.",2
+8,"I’ve got a lot to do, but it’s hard to stay on top of everything. I’m just not motivated right now.",2
+9,"I’ve got a busy day ahead, trying to stay on top of things but not sure how it’ll all go.",3
+10,"I’ve made a to-do list, but I’m not sure if I’ll get everything done today.",3
+11,"I try to plan my day, but sometimes life gets in the way. I’ll get it done eventually.",3
+12,"I’m trying to keep things organized, but I know I still have some work to do.",3
+13,"I’ve planned out my day with some flexibility in case things run over, but I’m confident I’ll be able to finish everything I need to do.",4
+14,"I’ve been working on a project all week, and while I’ve made significant progress, I’m still tweaking some details to make sure it’s just right.",4
+15,"I’ve set up a general routine to keep my work-life balanced. I try to stick to it, but I don’t stress too much if things get off track.",4
+16,"I’ve organized my workspace and made a to-do list for the week, but I know that sometimes things come up and I need to adapt.",4
+17,I spent the morning organizing every aspect of my home and work life. It’s so satisfying to see everything in order.,5
+18,"My to-do list is meticulously planned out, and I’m confident I’ll accomplish everything on time, as always.",5
+19,"I just spent hours preparing for my presentation, making sure every detail is perfect. I believe in doing things thoroughly.",5
+20,"I’ve set up a strict schedule for myself this week, so I can make sure everything gets done efficiently. I’m excited to stay on track.",5
